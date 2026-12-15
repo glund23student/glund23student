@@ -14,3 +14,21 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+A brief introduction about yourself.
+Your current role, interests, and skills.
+Links to your projects, blogs, or portfolio.
+A fun personal touch, like hobbies or emojis to make it friendly.
+
+
+I am curious unable to limit my interests right now i am looking into usage of AI in development and how to breakfastmax ( getting the perfect nutrition, fast and easy, and making it taste good!) . Next interest is cybersecurity and financemaxing! 
+
+right now my role is stay at home freelancer with focus on sending job application and creating systems. 
+
+weaknessess = what i do not know how to use 
+strengths = the packages and such that you know how to use 
+
+the following project i am proud of = https://github.com/BachelorProjectSW/kubernetes_application
+the following is what i am working on = https://github.com/glund23student/project-1-
+
+
+
