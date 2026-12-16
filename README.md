@@ -1,38 +1,22 @@
-<!-- ═════════════════════════ TITLE PAGE ═════════════════════════ -->
+<!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Zafir, Esq. Freelancer, Builder of Systems, Devoted Optimizer of All Things"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E3E8D6,50:EFE7D8,100:EAD9C8&height=210&section=header&text=Miss%20Zafir&fontSize=62&fontColor=5C4A3A&fontAlignY=36&desc=Freelancer%20%C2%B7%20Builder%20of%20Systems%20%C2%B7%20Devoted%20Optimizer%20of%20All%20Things&descSize=17&descAlignY=58&descColor=6B7F5A&animation=fadeIn" width="100%" alt="Miss Zafir"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Occupation-Freelancer-C9A84C?style=for-the-badge&labelColor=14213D" alt="Occupation: Freelancer"/>
-  <img src="https://img.shields.io/badge/Presently%20Studying-AI%20Agents-C9A84C?style=for-the-badge&labelColor=14213D" alt="Presently studying: AI Agents"/>
-  <img src="https://img.shields.io/badge/Status-Receiving%20Offers-7B2D3A?style=for-the-badge&labelColor=14213D" alt="Status: Receiving offers"/>
-  <img src="https://komarev.com/ghpvc/?username=glund23student&label=Callers%20Received&color=c9a84c&style=for-the-badge" alt="Callers received"/>
+  <img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English&size=24&pause=1400&color=7A8B62&center=true&vCenter=true&width=680&lines=A+lady+of+leisure+(and+job+applications);Presently+engaged+in+the+study+of+AI+agents;Breakfast%2C+optimized.+Finances%2C+optimized.+Code%2C+optimized.;Seeking+to+know+what+I+know+not" alt="Typing SVG"/>
 </p>
 
 <p align="center">
-  <i><b>Contents:</b>
-  <a href="#chapter-i">I. Introduction</a> ·
-  <a href="#chapter-ii">II. Pursuits</a> ·
-  <a href="#chapter-iii">III. The Ledger</a> ·
-  <a href="#chapter-iv">IV. The Journey</a> ·
-  <a href="#chapter-v">V. Works</a> ·
-  <a href="#chapter-vi">VI. Instruments</a></i>
+  <img src="https://img.shields.io/badge/Occupation-Freelancer-9CAF88?style=for-the-badge&labelColor=5C4A3A" alt="Occupation"/>
+  <img src="https://img.shields.io/badge/Presently%20studying-AI%20Agents-C4A484?style=for-the-badge&labelColor=5C4A3A" alt="Studying"/>
+  <img src="https://komarev.com/ghpvc/?username=glund23student&label=Callers%20Received&color=b5a48a&style=for-the-badge" alt="Callers received"/>
 </p>
 
-<br/>
+<p align="center">❦ ──────── ✦ ──────── ❦</p>
 
-<!-- ═════════════════════════ CHAPTER I ═════════════════════════ -->
-<a id="chapter-i"></a>
-<p align="center"><img src="assets/section-1.svg" width="100%" alt="Chapter I: A Brief Introduction"/></p>
-
-<p align="center">
-  <i>“It is a truth universally acknowledged, that a developer<br/>
-  in possession of a good idea must be in want of an AI agent.”</i><br/>
-  <sub>(with sincere apologies to Miss Austen, 1813)</sub>
-</p>
-
-<br/>
+<!-- ═══════════════ I. INTRODUCTION ═══════════════ -->
+<h2 align="center"><i>§ I. A Brief Introduction</i></h2>
 
 <p align="center">
   At present I am a freelancer of the <i>stay-at-home</i> variety, occupied chiefly<br/>
@@ -41,131 +25,91 @@
   and so I have resolved simply to <b>optimize all of them</b>.
 </p>
 
-<p align="center">
-  <img src="assets/calling-card.svg" width="600" alt="Calling card: Mr. Zafir, Freelancer and Builder of Systems. At home, and presently receiving offers of employment and proposals of collaboration."/>
-</p>
+<p align="center">❦ ──────── ✦ ──────── ❦</p>
 
-<br/>
-
-<!-- ═════════════════════════ CHAPTER II ═════════════════════════ -->
-<a id="chapter-ii"></a>
-<p align="center"><img src="assets/section-2.svg" width="100%" alt="Chapter II: Present Pursuits"/></p>
+<!-- ═══════════════ II. PURSUITS ═══════════════ -->
+<h2 align="center"><i>§ II. Present Pursuits</i></h2>
 
 <div align="center">
 
-| | Pursuit | Particulars |
-|:---:|:---|:---|
-| **I.** | **The Employment of AI in Development** | Determining how one might build better and faster with AI as one's assistant |
-| **II.** | **The Noble Art of Breakfastmaxing** | The perfect nutrition: fast, simple, and *genuinely delicious* |
-| **III.** | **Cybersecurity** | Next upon my list, for one must guard the estate |
-| **IV.** | **Financemaxing** | For one must, after all, keep up appearances |
+| Pursuit | Particulars |
+|:---|:---|
+| **The Employment of AI in Development** | Determining how one might build better and faster with AI as one's assistant |
+| **The Noble Art of Breakfastmaxing** | The perfect nutrition: fast, simple, and *genuinely delicious*. A cause worth fighting for |
+| **Cybersecurity** | Next upon my list, for one must guard the estate |
+| **Financemaxing** | For one must, after all, keep up appearances |
 
 </div>
 
-<details>
-<summary><i>Upon the Noble Art of Breakfastmaxing: a short treatise (click to unfold)</i></summary>
-<br/>
+<p align="center">❦ ──────── ✦ ──────── ❦</p>
 
-> A breakfast worthy of the name must satisfy **three principles**, and a gentleman shall accept no fewer:
+<!-- ═══════════════ III. JOURNEY ═══════════════ -->
+<h2 align="center"><i>§ III. The Journey Thus Far</i></h2>
+
+> *I.* Devoting myself to AI agents, and to the delicate matter of choosing which agents to employ.
 >
-> **I. Nutrition.** It must be *perfect*. Half measures are for the idle.<br/>
-> **II. Speed.** It must be fast and easy, for there are systems to be built.<br/>
-> **III. Taste.** It must taste good, for otherwise, what was the point of any of it?
+> *II.* Aspiring to learn enough to know what I do not know, and then to learn what I did not know.
 >
-> <sub><i>The author is presently refining the recipe. Further editions to follow.</i></sub>
+> *III.* Attending webinars and presentations on the uses of AI: the salons of our modern age.
 
-</details>
+<p align="center">❦ ──────── ✦ ──────── ❦</p>
 
-<br/>
-
-<!-- ═════════════════════════ CHAPTER III ═════════════════════════ -->
-<a id="chapter-iii"></a>
-<p align="center"><img src="assets/section-3.svg" width="100%" alt="Chapter III: The Ledger of Optimization"/></p>
-
-<p align="center">
-  <img src="assets/ledger.svg" width="760" alt="The Ledger of Optimization: Code and Systems, most satisfactory. Breakfast, near perfection. AI Agents, diligently pursued. Finances, accruing interest. Cybersecurity, next upon the list."/>
-</p>
-
-<br/>
-
-<!-- ═════════════════════════ CHAPTER IV ═════════════════════════ -->
-<a id="chapter-iv"></a>
-<p align="center"><img src="assets/section-4.svg" width="100%" alt="Chapter IV: The Journey Thus Far"/></p>
-
-> **I. Of Present Occupation.** I am devoting myself to AI agents, and to the delicate matter of choosing *which* agents to employ.
->
-> **II. Of Ambition.** I aspire to learn enough to know what I do not know, and then to learn what I did not know.
->
-> **III. Of Society.** I attend webinars and presentations on the uses of AI: the salons of our modern age.
-
-<br/>
-
-<!-- ═════════════════════════ CHAPTER V ═════════════════════════ -->
-<a id="chapter-v"></a>
-<p align="center"><img src="assets/section-5.svg" width="100%" alt="Chapter V: Works of Note"/></p>
+<!-- ═══════════════ IV. WORKS ═══════════════ -->
+<h2 align="center"><i>§ IV. Works of Note</i></h2>
 
 <p align="center">
   <a href="https://github.com/BachelorProjectSW/kubernetes_application">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BachelorProjectSW&repo=kubernetes_application&bg_color=14213D&title_color=E8D18A&icon_color=C9A84C&text_color=F5EEDC&border_color=C9A84C" alt="kubernetes_application"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BachelorProjectSW&repo=kubernetes_application&bg_color=F4EFE6&title_color=5C4A3A&icon_color=8A9A72&text_color=6B5744&border_color=D8C3A5" alt="kubernetes_application"/>
   </a>
   <a href="https://github.com/glund23student/project-1-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=glund23student&repo=project-1-&bg_color=14213D&title_color=E8D18A&icon_color=C9A84C&text_color=F5EEDC&border_color=C9A84C" alt="project-1-"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=glund23student&repo=project-1-&bg_color=F4EFE6&title_color=5C4A3A&icon_color=C4A484&text_color=6B5744&border_color=D8C3A5" alt="project-1-"/>
   </a>
 </p>
 
-<div align="center">
+<p align="center">
+  <i>The work of which I am most proud:</i> <a href="https://github.com/BachelorProjectSW/kubernetes_application"><b>kubernetes_application</b></a><br/>
+  <i>The work presently upon my desk:</i> <a href="https://github.com/glund23student/project-1-"><b>project-1-</b></a>
+</p>
 
-| | Work | Remarks |
-|:---:|:---|:---|
-| 🏆 | [**kubernetes_application**](https://github.com/BachelorProjectSW/kubernetes_application) | *The work of which I am most proud* |
-| 🖋️ | [**project-1-**](https://github.com/glund23student/project-1-) | *The work presently upon my desk* |
+<p align="center">❦ ──────── ✦ ──────── ❦</p>
 
-</div>
-
-<br/>
-
-<!-- ═════════════════════════ CHAPTER VI ═════════════════════════ -->
-<a id="chapter-vi"></a>
-<p align="center"><img src="assets/section-6.svg" width="100%" alt="Chapter VI: Instruments and Implements"/></p>
+<!-- ═══════════════ V. TECH STACK ═══════════════ -->
+<h2 align="center"><i>§ V. Instruments &amp; Implements</i></h2>
 
 <h4 align="center"><i>Of Primary Employ</i></h4>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-14213D?style=for-the-badge&logo=python&logoColor=E8D18A" alt="Python"/>
-  <img src="https://img.shields.io/badge/Java-14213D?style=for-the-badge&logo=openjdk&logoColor=E8D18A" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-14213D?style=for-the-badge&logo=springboot&logoColor=E8D18A" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-14213D?style=for-the-badge&logo=postgresql&logoColor=E8D18A" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Docker-14213D?style=for-the-badge&logo=docker&logoColor=E8D18A" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Git-14213D?style=for-the-badge&logo=git&logoColor=E8D18A" alt="Git"/>
-  <img src="https://img.shields.io/badge/Claude-14213D?style=for-the-badge&logo=claude&logoColor=E8D18A" alt="Claude"/>
+  <img src="https://img.shields.io/badge/Python-7A8B62?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Java-7A8B62?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-7A8B62?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-7A8B62?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Docker-7A8B62?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Git-7A8B62?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Claude-7A8B62?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
 </p>
 
 <h4 align="center"><i>Of Passing Acquaintance</i></h4>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-7B2D3A?style=for-the-badge&logo=typescript&logoColor=F5EEDC" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/SQL-7B2D3A?style=for-the-badge&logo=databricks&logoColor=F5EEDC" alt="SQL"/>
-  <img src="https://img.shields.io/badge/BigQuery-7B2D3A?style=for-the-badge&logo=googlebigquery&logoColor=F5EEDC" alt="BigQuery"/>
-  <img src="https://img.shields.io/badge/Kubernetes-7B2D3A?style=for-the-badge&logo=kubernetes&logoColor=F5EEDC" alt="Kubernetes"/>
-  <img src="https://img.shields.io/badge/Google%20Cloud-7B2D3A?style=for-the-badge&logo=googlecloud&logoColor=F5EEDC" alt="Google Cloud"/>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-7B2D3A?style=for-the-badge&logo=githubactions&logoColor=F5EEDC" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/pytest-7B2D3A?style=for-the-badge&logo=pytest&logoColor=F5EEDC" alt="pytest"/>
-  <img src="https://img.shields.io/badge/Tailscale-7B2D3A?style=for-the-badge&logo=tailscale&logoColor=F5EEDC" alt="Tailscale"/>
+  <img src="https://img.shields.io/badge/TypeScript-B08968?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/SQL-B08968?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/BigQuery-B08968?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery"/>
+  <img src="https://img.shields.io/badge/Kubernetes-A39E8F?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/Google%20Cloud-A39E8F?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-A39E8F?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/pytest-8C7B65?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest"/>
+  <img src="https://img.shields.io/badge/Tailscale-8C7B65?style=for-the-badge&logo=tailscale&logoColor=white" alt="Tailscale"/>
 </p>
 
-<br/><br/>
+<p align="center">❦ ──────── ✦ ──────── ❦</p>
 
-<!-- ═════════════════════════ CLOSING ═════════════════════════ -->
+<!-- ═══════════════ CLOSING ═══════════════ -->
 <p align="center">
   <i>I remain, dear visitor,<br/>
-  your most humble and obedient servant,</i>
+  your most humble and obedient servant,</i><br/><br/>
+  <b><i>Miss Zafir</i></b>
 </p>
 
 <p align="center">
-  <img src="assets/seal.svg" width="110" alt="Wax seal bearing the letter Z"/><br/>
-  <b><i>Zafir</i></b>
-</p>
-
-<p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Finis"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EAD9C8,50:EFE7D8,100:E3E8D6&height=110&section=footer" width="100%" alt="footer"/>
 </p>
