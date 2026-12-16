@@ -1,6 +1,6 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DCE6F2,50:F6F2F4,100:F3DDE2&height=210&section=header&text=Miss%20Zafir&fontSize=62&fontColor=5E6E8C&fontAlignY=36&desc=Freelancer%20%C2%B7%20Builder%20of%20Systems&descSize=17&descAlignY=58&descColor=4F5B70&animation=fadeIn" width="100%" alt="Miss Zafir"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DCE6F2,50:F6F2F4,100:F3DDE2&height=210&section=header&text=Miss%20Zafir&fontSize=62&fontColor=7A5C4F&fontAlignY=36&desc=Freelancer%20%C2%B7%20Builder%20of%20Systems&descSize=17&descAlignY=58&descColor=4F5B70&animation=fadeIn" width="100%" alt="Miss Zafir"/>
 </p>
 
 <p align="center">
@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Occupation-Freelancer-8FA8C8?style=for-the-badge&labelColor=4F5B70" alt="Occupation"/>
-  <img src="https://img.shields.io/badge/Presently%20studying-AI%20Agents-D4A5B0?style=for-the-badge&labelColor=4F5B70" alt="Studying"/>
-  <img src="https://komarev.com/ghpvc/?username=glund23student&label=Callers%20Received&labelColor=4F5B70&color=D4A5B0&style=for-the-badge" alt="Callers received"/>
+  <img src="https://img.shields.io/badge/Occupation-Freelancer-8FA8C8?style=for-the-badge&labelColor=6B5048" alt="Occupation"/>
+  <img src="https://img.shields.io/badge/Presently%20studying-AI%20Agents-D4A5B0?style=for-the-badge&labelColor=6B5048" alt="Studying"/>
+  <img src="https://komarev.com/ghpvc/?username=glund23student&label=Callers%20Received&labelColor=6B5048&color=D4A5B0&style=for-the-badge" alt="Callers received"/>
 </p>
 
 <p align="center">❦ ──────── ✦ ──────── ❦</p>
@@ -59,10 +59,10 @@
 
 <p align="center">
   <a href="https://github.com/BachelorProjectSW/kubernetes_application">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BachelorProjectSW&repo=kubernetes_application&bg_color=F8F6F8&title_color=5E6E8C&icon_color=8FA8C8&text_color=4F5B70&border_color=E3C4CC" alt="kubernetes_application"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BachelorProjectSW&repo=kubernetes_application&bg_color=F8F6F8&title_color=7A5C4F&icon_color=8FA8C8&text_color=4F5B70&border_color=E3C4CC" alt="kubernetes_application"/>
   </a>
   <a href="https://github.com/glund23student/project-1-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=glund23student&repo=project-1-&bg_color=F8F6F8&title_color=5E6E8C&icon_color=D4A5B0&text_color=4F5B70&border_color=E3C4CC" alt="project-1-"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=glund23student&repo=project-1-&bg_color=F8F6F8&title_color=7A5C4F&icon_color=D4A5B0&text_color=4F5B70&border_color=E3C4CC" alt="project-1-"/>
   </a>
 </p>
 
@@ -91,14 +91,14 @@
 <h4 align="center"><i>Of Passing Acquaintance</i></h4>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-D4A5B0?style=for-the-badge&logo=typescript&logoColor=4F5B70" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/SQL-D4A5B0?style=for-the-badge&logo=databricks&logoColor=4F5B70" alt="SQL"/>
-  <img src="https://img.shields.io/badge/BigQuery-D4A5B0?style=for-the-badge&logo=googlebigquery&logoColor=4F5B70" alt="BigQuery"/>
-  <img src="https://img.shields.io/badge/Kubernetes-D4A5B0?style=for-the-badge&logo=kubernetes&logoColor=4F5B70" alt="Kubernetes"/>
-  <img src="https://img.shields.io/badge/Google%20Cloud-D4A5B0?style=for-the-badge&logo=googlecloud&logoColor=4F5B70" alt="Google Cloud"/>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-D4A5B0?style=for-the-badge&logo=githubactions&logoColor=4F5B70" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/pytest-D4A5B0?style=for-the-badge&logo=pytest&logoColor=4F5B70" alt="pytest"/>
-  <img src="https://img.shields.io/badge/Tailscale-D4A5B0?style=for-the-badge&logo=tailscale&logoColor=4F5B70" alt="Tailscale"/>
+  <img src="https://img.shields.io/badge/TypeScript-D4A5B0?style=for-the-badge&logo=typescript&logoColor=6B5048" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/SQL-D4A5B0?style=for-the-badge&logo=databricks&logoColor=6B5048" alt="SQL"/>
+  <img src="https://img.shields.io/badge/BigQuery-D4A5B0?style=for-the-badge&logo=googlebigquery&logoColor=6B5048" alt="BigQuery"/>
+  <img src="https://img.shields.io/badge/Kubernetes-D4A5B0?style=for-the-badge&logo=kubernetes&logoColor=6B5048" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/Google%20Cloud-D4A5B0?style=for-the-badge&logo=googlecloud&logoColor=6B5048" alt="Google Cloud"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-D4A5B0?style=for-the-badge&logo=githubactions&logoColor=6B5048" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/pytest-D4A5B0?style=for-the-badge&logo=pytest&logoColor=6B5048" alt="pytest"/>
+  <img src="https://img.shields.io/badge/Tailscale-D4A5B0?style=for-the-badge&logo=tailscale&logoColor=6B5048" alt="Tailscale"/>
 </p>
 
 <p align="center">❦ ──────── ✦ ──────── ❦</p>
