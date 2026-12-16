@@ -1,6 +1,6 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2D1D8,50:D9D0E6,100:C9D6E8&height=210&section=header&text=Miss%20Zafir&fontSize=62&fontColor=3E4A6B&fontAlignY=36&desc=Freelancer%20%C2%B7%20Builder%20of%20Systems%20%C2%B7%20Devoted%20Optimizer%20of%20All%20Things&descSize=17&descAlignY=58&descColor=6E6A8E&animation=fadeIn" width="100%" alt="Miss Zafir"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2D1D8,50:D9D0E6,100:C9D6E8&height=210&section=header&text=Miss%20Zafir&fontSize=62&fontColor=B5657A&fontAlignY=36&desc=Freelancer%20%C2%B7%20Builder%20of%20Systems%20%C2%B7%20Devoted%20Optimizer%20of%20All%20Things&descSize=17&descAlignY=58&descColor=6E6A8E&animation=fadeIn" width="100%" alt="Miss Zafir"/>
 </p>
 
 <p align="center">
@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Occupation-Freelancer-7D9BBF?style=for-the-badge&labelColor=4A5578" alt="Occupation"/>
-  <img src="https://img.shields.io/badge/Presently%20studying-AI%20Agents-9CAF88?style=for-the-badge&labelColor=4A5578" alt="Studying"/>
-  <img src="https://komarev.com/ghpvc/?username=glund23student&label=Callers%20Received&color=d8a7b1&style=for-the-badge" alt="Callers received"/>
+  <img src="https://img.shields.io/badge/Occupation-Freelancer-7D9BBF?style=for-the-badge&labelColor=9D8BC4" alt="Occupation"/>
+  <img src="https://img.shields.io/badge/Presently%20studying-AI%20Agents-9CAF88?style=for-the-badge&labelColor=9D8BC4" alt="Studying"/>
+  <img src="https://komarev.com/ghpvc/?username=glund23student&label=Callers%20Received&labelColor=9d8bc4&color=d8a7b1&style=for-the-badge" alt="Callers received"/>
 </p>
 
 <p align="center">❦ ──────── ✦ ──────── ❦</p>
@@ -59,10 +59,10 @@
 
 <p align="center">
   <a href="https://github.com/BachelorProjectSW/kubernetes_application">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BachelorProjectSW&repo=kubernetes_application&bg_color=FBF3F4&title_color=4A5578&icon_color=C27C8E&text_color=6E6A8E&border_color=E8C5CB" alt="kubernetes_application"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BachelorProjectSW&repo=kubernetes_application&bg_color=FBF3F4&title_color=B5657A&icon_color=C27C8E&text_color=6E6A8E&border_color=E8C5CB" alt="kubernetes_application"/>
   </a>
   <a href="https://github.com/glund23student/project-1-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=glund23student&repo=project-1-&bg_color=FBF3F4&title_color=4A5578&icon_color=C27C8E&text_color=6E6A8E&border_color=E8C5CB" alt="project-1-"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=glund23student&repo=project-1-&bg_color=FBF3F4&title_color=B5657A&icon_color=C27C8E&text_color=6E6A8E&border_color=E8C5CB" alt="project-1-"/>
   </a>
 </p>
 
