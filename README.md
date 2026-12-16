@@ -1,6 +1,6 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2D1D8,50:D9D0E6,100:C9D6E8&height=210&section=header&text=Miss%20Zafir&fontSize=62&fontColor=B5657A&fontAlignY=36&desc=Freelancer%20%C2%B7%20Builder%20of%20Systems%20%C2%B7%20Devoted%20Optimizer%20of%20All%20Things&descSize=17&descAlignY=58&descColor=6E6A8E&animation=fadeIn" width="100%" alt="Miss Zafir"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2D1D8,50:D9D0E6,100:C9D6E8&height=210&section=header&text=Miss%20Zafir&fontSize=62&fontColor=B5657A&fontAlignY=36&desc=Freelancer%20%C2%B7%20Builder%20of%20Systems&descSize=17&descAlignY=58&descColor=6E6A8E&animation=fadeIn" width="100%" alt="Miss Zafir"/>
 </p>
 
 <p align="center">
