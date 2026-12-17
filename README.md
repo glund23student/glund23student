@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English&size=24&pause=1400&color=C48B9A&center=true&vCenter=true&width=680&lines=A+lady+of+leisure+(and+job+applications);Presently+engaged+in+the+study+of+AI+agents;Breakfast%2C+optimized.+Finances%2C+optimized.+Code%2C+optimized.;Seeking+to+know+what+I+know+not" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English&size=24&pause=1400&color=C48B9A&center=true&vCenter=true&width=680&lines=A+software+engineer+in+want+of+a+position;Presently+engaged+in+the+study+of+AI+agents;Breakfast%2C+optimized.+Finances%2C+optimized.+Code%2C+optimized.;Seeking+to+know+what+I+know+not" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -19,8 +19,8 @@
 <h2 align="center"><i>§ I. A Brief Introduction</i></h2>
 
 <p align="center">
-  At present I am a freelancer of the <i>stay-at-home</i> variety, occupied chiefly<br/>
-  with the composing of job applications and the <b>construction of systems</b>.<br/><br/>
+  At present I am a <b>software engineer</b> in pursuit of a position worthy of my talents,<br/>
+  devoting my days to the <b>construction of systems</b> and the study of AI.<br/><br/>
   I confess myself quite incapable of limiting my interests,<br/>
   and so I have resolved simply to <b>optimize all of them</b>.
 </p>
