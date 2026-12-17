@@ -35,9 +35,9 @@
 | Pursuit | Particulars |
 |:---|:---|
 | **The Employment of AI in Development** | Determining how one might build better and faster with AI as one's assistant |
-| **The Noble Art of Breakfastmaxing** | The perfect nutrition: fast, simple, and *genuinely delicious*. A cause worth fighting for |
+| **The Architecture of Systems** | Designing software that scales gracefully, for a well-built house outlasts its builder |
 | **Cybersecurity** | Next upon my list, for one must guard the estate |
-| **Financemaxing** | For one must, after all, keep up appearances |
+| **The Noble Art of Breakfastmaxing** | The perfect nutrition: fast, simple, and *genuinely delicious*. A cause worth fighting for |
 
 </div>
 
