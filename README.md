@@ -48,7 +48,7 @@
 
 > *I.* Devoting myself to AI agents, and to the delicate matter of choosing which agents to employ.
 >
-> *II.* Aspiring to learn enough to know what I do not know, and then to learn what I did not know.
+> *II.* Orchestrating containers with Kubernetes, for even the finest software must be properly housed and attended to.
 >
 > *III.* Attending webinars and presentations on the uses of AI: the salons of our modern age.
 
