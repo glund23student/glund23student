@@ -1,6 +1,6 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DCE6F2,50:F6F2F4,100:F3DDE2&height=210&section=header&text=Miss%20Zafir&fontSize=62&fontColor=7A5C4F&fontAlignY=36&desc=Freelancer%20%C2%B7%20Builder%20of%20Systems&descSize=17&descAlignY=58&descColor=4F5B70&animation=fadeIn" width="100%" alt="Miss Zafir"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DCE6F2,50:F6F2F4,100:F3DDE2&height=210&section=header&text=Miss%20Zafir&fontSize=62&fontColor=7A5C4F&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Builder%20of%20Systems&descSize=17&descAlignY=58&descColor=4F5B70&animation=fadeIn" width="100%" alt="Miss Zafir"/>
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Occupation-Freelancer-8FA8C8?style=for-the-badge&labelColor=6B5048" alt="Occupation"/>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-8FA8C8?style=for-the-badge&labelColor=6B5048" alt="Status: Open to Work"/>
   <img src="https://img.shields.io/badge/Presently%20studying-AI%20Agents-D4A5B0?style=for-the-badge&labelColor=6B5048" alt="Studying"/>
   <img src="https://komarev.com/ghpvc/?username=glund23student&label=Callers%20Received&labelColor=6B5048&color=D4A5B0&style=for-the-badge" alt="Callers received"/>
 </p>
