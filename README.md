@@ -46,11 +46,11 @@
 <!-- ═══════════════ III. JOURNEY ═══════════════ -->
 <h2 align="center"><i>§ III. The Journey Thus Far</i></h2>
 
-> *I.* Devoting myself to AI agents, and to the delicate matter of choosing which agents to employ.
+> *I.* Architecting and containerizing reliable backend services with Python, Java/Spring Boot, PostgreSQL, and Docker.
 >
-> *II.* Orchestrating containers with Kubernetes, for even the finest software must be properly housed and attended to.
+> *II.* Studying the delicate art of AI agents—both deciding which agent to deploy and building validated workflows like automated issue triage.
 >
-> *III.* Attending webinars and presentations on the uses of AI: the salons of our modern age.
+> *III.* Choosing boring, maintainable engineering every time: clean APIs, solid PostgreSQL schemas, and tests that actually catch bugs.
 
 <p align="center">❦ ──────── ✦ ──────── ❦</p>
 
